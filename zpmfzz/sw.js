@@ -1,4 +1,4 @@
-const CACHE_NAME = 'rhythm-fighter-v2.0.1';
+const CACHE_NAME = 'rhythm-fighter-v2.0.1-gate1';
 const urlsToCache = [
   './',
   './index.html', 
